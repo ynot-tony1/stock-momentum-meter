@@ -1,0 +1,466 @@
+.page {
+  position: relative;
+  min-height: 100vh;
+  padding: 48px 20px 56px;
+  overflow: hidden;
+}
+
+.bgGlowTop {
+  position: absolute;
+  top: -180px;
+  left: 10%;
+  width: 420px;
+  height: 420px;
+  background: radial-gradient(circle, rgba(110, 168, 254, 0.18), transparent 70%);
+  pointer-events: none;
+  filter: blur(8px);
+}
+
+.bgGlowBottom {
+  position: absolute;
+  right: 8%;
+  bottom: -220px;
+  width: 420px;
+  height: 420px;
+  background: radial-gradient(circle, rgba(64, 192, 87, 0.08), transparent 72%);
+  pointer-events: none;
+  filter: blur(10px);
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.hero {
+  margin-bottom: 28px;
+}
+
+.heroBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 12px;
+  border: 1px solid rgba(110, 168, 254, 0.24);
+  border-radius: 999px;
+  background: rgba(110, 168, 254, 0.08);
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 11px;
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+.title {
+  margin: 0 0 12px;
+  font-size: clamp(34px, 5vw, 56px);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+}
+
+.subtext {
+  max-width: 760px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: minmax(340px, 1fr) minmax(400px, 1.06fr);
+  gap: 22px;
+  align-items: start;
+}
+
+.panel {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01)),
+    var(--panel);
+  border: 1px solid rgba(85, 107, 157, 0.34);
+  border-radius: 22px;
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.02);
+  padding: 22px;
+}
+
+.panelHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.panelTitle {
+  margin: 0 0 6px;
+  font-size: 34px;
+  font-size: clamp(24px, 2.4vw, 32px);
+  line-height: 1.1;
+}
+
+.panelSubtitle {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px 14px;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.labelText {
+  color: #c6d3ee;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.input {
+  width: 100%;
+  border-radius: 14px;
+  border: 1px solid rgba(87, 111, 164, 0.42);
+  background: rgba(25, 36, 58, 0.88);
+  color: var(--text);
+  padding: 14px 15px;
+  font-size: 16px;
+  outline: none;
+  transition:
+    border-color 0.18s ease,
+    box-shadow 0.18s ease,
+    transform 0.18s ease,
+    background 0.18s ease;
+}
+
+.input::placeholder {
+  color: #7e90b7;
+}
+
+.input:focus {
+  border-color: rgba(110, 168, 254, 0.72);
+  box-shadow: 0 0 0 4px rgba(110, 168, 254, 0.12);
+  background: rgba(29, 42, 67, 0.98);
+}
+
+.formulaPanel {
+  margin-top: 22px;
+  padding: 18px;
+  border-radius: 18px;
+  border: 1px solid rgba(87, 111, 164, 0.3);
+  background: rgba(10, 18, 35, 0.34);
+}
+
+.formulaHeader {
+  margin-bottom: 16px;
+}
+
+.formulaTitle {
+  margin: 0 0 6px;
+  font-size: 17px;
+}
+
+.formulaSubtitle {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.formulaGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.formulaCard {
+  border: 1px solid rgba(87, 111, 164, 0.24);
+  background: rgba(255, 255, 255, 0.015);
+  border-radius: 14px;
+  padding: 12px 13px;
+}
+
+.formulaCardLabel {
+  font-size: 13px;
+  font-weight: 700;
+  color: #d9e5ff;
+  margin-bottom: 6px;
+}
+
+.formulaCardText {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.verdictPanel {
+  padding: 18px;
+  border-radius: 18px;
+  border: 1px solid rgba(87, 111, 164, 0.3);
+  background:
+    radial-gradient(circle at top right, rgba(110, 168, 254, 0.1), transparent 45%),
+    rgba(18, 28, 47, 0.95);
+  margin-bottom: 20px;
+}
+
+.verdictMeta {
+  margin-bottom: 14px;
+}
+
+.verdictEyebrow {
+  display: inline-flex;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(110, 168, 254, 0.08);
+  border: 1px solid rgba(110, 168, 254, 0.22);
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.verdictMain {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.verdictGrade {
+  min-width: 84px;
+  height: 84px;
+  border-radius: 20px;
+  display: grid;
+  place-items: center;
+  font-size: 32px;
+  font-weight: 800;
+  border: 1px solid rgba(87, 111, 164, 0.34);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.verdictCopy {
+  flex: 1;
+}
+
+.verdictHeadline {
+  margin: 0 0 6px;
+  font-size: 28px;
+  line-height: 1.15;
+}
+
+.verdictSubline {
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.sectionBlock {
+  margin-top: 22px;
+}
+
+.sectionHeadingRow {
+  margin-bottom: 12px;
+}
+
+.sectionTitle {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.2;
+}
+
+.metricGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.metricCard {
+  position: relative;
+  border-radius: 18px;
+  border: 1px solid rgba(87, 111, 164, 0.28);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01)),
+    rgba(17, 26, 43, 0.96);
+  padding: 16px;
+  min-height: 136px;
+}
+
+.metricTopRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.metricTitle {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.metricBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 34px;
+  padding: 5px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+  border: 1px solid rgba(87, 111, 164, 0.26);
+}
+
+.metricValue {
+  font-size: clamp(24px, 2.6vw, 34px);
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 8px;
+}
+
+.metricNote {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.insightGrid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 14px;
+  margin-top: 22px;
+}
+
+.insightCard {
+  border-radius: 18px;
+  border: 1px solid rgba(87, 111, 164, 0.28);
+  background: rgba(17, 26, 43, 0.92);
+  padding: 18px;
+}
+
+.insightText {
+  margin: 14px 0 10px;
+  color: var(--text);
+  line-height: 1.75;
+  font-size: 15px;
+}
+
+.insightSubtext {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.75;
+  font-size: 14px;
+}
+
+.noRiskText {
+  margin: 14px 0 0;
+  color: var(--muted);
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+.alert {
+  border-radius: 16px;
+  border: 1px solid rgba(255, 176, 122, 0.22);
+  background: rgba(255, 176, 122, 0.06);
+  color: #ffd1a8;
+  padding: 14px 16px;
+  font-size: 15px;
+}
+
+.emptyState {
+  margin-top: 18px;
+  border-radius: 18px;
+  border: 1px dashed rgba(87, 111, 164, 0.28);
+  background: rgba(255, 255, 255, 0.012);
+  padding: 18px;
+}
+
+.emptyStateTitle {
+  margin-bottom: 8px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.emptyStateText {
+  color: var(--muted);
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+.riskList {
+  margin: 14px 0 0;
+  padding-left: 18px;
+  color: var(--muted);
+  line-height: 1.75;
+}
+
+.good {
+  background: rgba(64, 192, 87, 0.14);
+  color: #90f0a7;
+}
+
+.watch {
+  background: rgba(255, 193, 7, 0.14);
+  color: #ffe18c;
+}
+
+.risk {
+  background: rgba(255, 107, 107, 0.14);
+  color: #ffb0b0;
+}
+
+.cold,
+.neutral {
+  background: rgba(110, 168, 254, 0.14);
+  color: #bdd8ff;
+}
+
+@media (max-width: 1080px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .page {
+    padding: 28px 14px 42px;
+  }
+
+  .formGrid,
+  .metricGrid,
+  .insightGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .verdictMain {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .verdictGrade {
+    min-width: 72px;
+    width: 72px;
+    height: 72px;
+    font-size: 28px;
+  }
+
+  .title {
+    font-size: 38px;
+  }
+
+  .subtext {
+    font-size: 16px;
+  }
+}
